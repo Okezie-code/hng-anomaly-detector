@@ -1,0 +1,13 @@
+log_file: "/var/log/nginx/hng-access.log"
+
+window_size: 60
+baseline_window: 1800
+baseline_interval: 60
+error_window: 60
+
+unban_schedule:
+  - 600
+  - 1800
+  - 7200
+
+slack_webhook: ""
